@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --navy: #020D26;
+    --slate-deep: #172B42;
+    --brand: #289DD2;
+    --brand-light: #8ED1FC;
+    --brand-accent: #0693E3;
+    --offwhite: #F4F7FA;
+    --on-dark: #FFFFFF;
+    --on-dark-muted: rgba(255, 255, 255, 0.68);
+    --background: #FFFFFF;
+    --foreground: #020D26;
+    --border: #E2E8F0;
+    --overlay-hero: linear-gradient(90deg, rgba(2, 13, 38, 0.65) 0%, rgba(2, 13, 38, 0.35) 55%, rgba(2, 13, 38, 0.15) 100%);
+    --overlay-tile: linear-gradient(180deg, transparent 35%, rgba(2, 13, 38, 0.9) 100%);
+    --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-inter), system-ui, sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-manrope), var(--font-inter), system-ui, sans-serif;
+    letter-spacing: -0.025em;
+  }
+
+  * {
+    border-color: var(--border);
+  }
+}
+
+@layer utilities {
+  .eyebrow {
+    font-family: var(--font-manrope), var(--font-inter), system-ui, sans-serif;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--brand);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.85rem;
+  }
+  .eyebrow::before {
+    content: "";
+    width: 2.5rem;
+    height: 2px;
+    background: var(--brand);
+  }
+
+  .bg-overlay-hero {
+    background-image: var(--overlay-hero);
+  }
+
+  .bg-overlay-tile {
+    background-image: var(--overlay-tile);
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(32px);
+    transition: opacity 1s var(--ease-out-expo), transform 1s var(--ease-out-expo);
+  }
+  .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+
+  .img-zoom {
+    transition: transform 1.2s var(--ease-out-expo);
+  }
+}
