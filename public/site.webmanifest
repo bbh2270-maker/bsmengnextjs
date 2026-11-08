@@ -1,0 +1,21 @@
+{
+  "name": "BSM Engineering & Construction Pte Ltd",
+  "short_name": "BSM Engineering",
+  "description": "BCA-registered Singapore contractor for office & commercial reinstatement, skilled technical manpower supply, electrical, ceiling, partition, awning and waterproofing works.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020D26",
+  "theme_color": "#020D26",
+  "icons": [
+    {
+      "src": "/assets/bsm-logo.jpeg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "/assets/bsm-logo.jpeg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}

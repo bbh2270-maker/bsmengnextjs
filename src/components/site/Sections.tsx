@@ -163,7 +163,7 @@ export function Contact() {
 }
 
 /* ---------- Footer ---------- */
-const footLinks = [{label:"About Us",to:"/about"},{label:"Services",to:"/services"},{label:"Projects",to:"/projects"},{label:"Industries",to:"/industries"},{label:"Careers",to:"/careers"},{label:"Contact Us",to:"/contact"}] as const;
+const footLinks = [{label:"About Us",to:"/about"},{label:"Services",to:"/services"},{label:"Projects",to:"/projects"},{label:"Industries",to:"/industries"},{label:"Careers",to:"/careers"},{label:"Contact Us",to:"/contact-us"}] as const;
 function FootTitle({ children }: { children: string }) {
   return (
     <div className="mb-8">

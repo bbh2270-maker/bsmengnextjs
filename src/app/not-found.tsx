@@ -15,7 +15,7 @@ export default function NotFound() {
             <Home className="w-4 h-4 mr-2" />
             Back to Home
           </Link>
-          <Link href="/contact" className="btn-secondary">
+          <Link href="/contact-us" className="btn-secondary">
             <ArrowLeft className="w-4 h-4 mr-2" />
             Contact Us
           </Link>

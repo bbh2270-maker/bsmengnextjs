@@ -299,23 +299,31 @@ export const PROJECTS = [
 
 export const FAQ_ITEMS = [
   {
-    question: 'What types of skilled workers does BSM Engineering provide?',
-    answer: 'We supply a comprehensive range of certified tradesmen including welders (6G/6GR), pipe fitters, structural fitters, riggers, scaffolders, electricians, instrumentation technicians, millwrights, NDT inspectors, QA/QC engineers, and more across all major engineering disciplines.',
+    question: 'What is office and commercial reinstatement in Singapore?',
+    answer: 'Tenancy reinstatement is the process of restoring a leased commercial, office, retail, or industrial space back to its original bare condition as stipulated in the tenancy agreement. This includes hacking drywall partitions, removing false ceilings, restoring flooring screed, terminating or rectifying electrical wiring and DB boxes, and repainting walls to landlord handover specifications.',
   },
   {
-    question: 'In which countries does BSM Engineering operate?',
-    answer: 'BSM Engineering has deployed manpower across 12+ countries including Singapore, Malaysia, Indonesia, Thailand, Vietnam, Philippines, India, UAE, Saudi Arabia, Qatar, Taiwan, and South Korea.',
+    question: 'Why do I need a BCA-registered contractor for commercial reinstatement?',
+    answer: 'Most building management teams and commercial landlords in Singapore (such as CapitaLand, Mapletree, CDL, and Ascendas) strictly require BCA-registered and bizSAFE Level 3 certified contractors with proper Public Liability Insurance to carry out demolition, hacking, electrical, and structural restoration works on their premises.',
   },
   {
-    question: 'What certifications and quality standards do you maintain?',
-    answer: 'We are ISO 9001:2015 (Quality), ISO 45001:2018 (Occupational Health & Safety), and ISO 14001:2015 (Environmental) certified. We also hold bizSAFE Star certification and are licensed by the Ministry of Manpower (MOM), Singapore.',
+    question: 'How long does a typical office reinstatement take in Singapore?',
+    answer: 'A standard office unit (1,000 to 5,000 sq ft) typically takes between 1 to 2 weeks. Larger commercial floors or complex retail spaces with heavy F&B kitchen fixtures or mezzanine hacking may require 3 to 4 weeks. BSM Engineering also offers expedited night-shift schedules to meet strict lease expiration deadlines.',
   },
   {
-    question: 'How quickly can you mobilize workers for a project?',
-    answer: 'Our rapid mobilization capability allows us to deploy workers within 7–14 days for standard requirements. For urgent or emergency shutdowns, we can mobilize skilled tradesmen within 48–72 hours from our pre-qualified talent pool.',
+    question: 'Does BSM Engineering guarantee landlord handover inspection approval?',
+    answer: 'Yes. We attend joint pre-handover inspections with the building management and landlord representative, address all itemized inspection defect checklists, and ensure 100% compliance so your tenancy security deposit is fully refunded without landlord penalties.',
   },
   {
-    question: 'Do you provide training and certification for workers?',
-    answer: 'Yes, all our workers undergo rigorous skills assessment, trade testing, safety induction (including BOSIET/HUET for offshore work), and relevant certification before deployment. We also provide ongoing skills development programs.',
+    question: 'What skilled technical manpower do you supply in Singapore?',
+    answer: 'We supply BCA CoreTrade and MOM-compliant skilled tradesmen including licensed electricians, PUB plumbers, certified 6G welders, pipe fitters, partition and ceiling installers, masons, painters, and experienced site safety supervisors for both short-term assignments and ongoing construction projects.',
+  },
+  {
+    question: 'Are your electrical and plumbing works carried out by licensed tradesmen?',
+    answer: 'Yes. All electrical works, DB box alterations, and cable reticulations are executed by EMA Licensed Electrical Workers (LEW), and all sanitary piping and drainage works comply with PUB licensed standards.',
+  },
+  {
+    question: 'How can I request a free site inspection and itemized quotation?',
+    answer: 'You can contact us via our website quote form, email enquiry@bsmengg.com, or call (+65) 6980 0553. Our site estimators provide a free on-site survey and a transparent, itemized quotation within 24 hours with zero hidden costs.',
   },
 ] as const;

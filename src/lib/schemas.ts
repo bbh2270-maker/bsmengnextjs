@@ -46,21 +46,37 @@ export function getOrganizationSchema() {
       '@type': 'OfferCatalog',
       name: 'Engineering & Construction Services',
       itemListElement: [
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Reinstatement & Hacking Work' } },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Technical Manpower Supply' } },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Awning & Canopy Work' } },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Electrical Installation & Maintenance' } },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'False Ceiling Work' } },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Waterproofing Works' } },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Plumbing & Sanitary Work' } },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Drywall Partition Work' } },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Painting Work' } },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Bus Duct Installation' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Commercial & Office Reinstatement Works', url: `${SITE_CONFIG.url}/reinstatement-hacking-work` } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Technical Manpower Supply Singapore', url: `${SITE_CONFIG.url}/manpower-supply` } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Electrical Installation & Maintenance', url: `${SITE_CONFIG.url}/electrical-work` } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'False Ceiling & Acoustic Grid Works', url: `${SITE_CONFIG.url}/ceiling-work` } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Plumbing & Sanitary Works', url: `${SITE_CONFIG.url}/plumbing-work` } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Drywall Partition & Wall Systems', url: `${SITE_CONFIG.url}/drywall-partition-work` } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Awning & Canopy Fabrication', url: `${SITE_CONFIG.url}/awning-work` } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Commercial Painting & Handover Repainting', url: `${SITE_CONFIG.url}/painting-work` } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Bus Duct Power Distribution', url: `${SITE_CONFIG.url}/bus-duct-work` } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Waterproofing & PU Injection Grouting', url: `${SITE_CONFIG.url}/waterproofing-works` } },
       ],
     },
     sameAs: [
       'https://www.linkedin.com/company/bsm-engineering',
     ],
+  };
+}
+
+export function getWebSiteSchema() {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    '@id': `${SITE_CONFIG.url}/#website`,
+    url: SITE_CONFIG.url,
+    name: SITE_CONFIG.name,
+    alternateName: 'BSM Engineering',
+    description: SITE_CONFIG.description,
+    inLanguage: 'en-SG',
+    publisher: {
+      '@id': `${SITE_CONFIG.url}/#organization`,
+    },
   };
 }
 

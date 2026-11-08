@@ -1,8 +1,8 @@
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import { Inter, Manrope } from 'next/font/google';
 import './globals.css';
 import { SITE_CONFIG } from '@/lib/constants';
-import { getOrganizationSchema } from '@/lib/schemas';
+import { getOrganizationSchema, getWebSiteSchema } from '@/lib/schemas';
 import { Header } from '@/components/site/Header';
 import { Footer } from '@/components/site/Sections';
 
@@ -17,6 +17,12 @@ const manrope = Manrope({
   variable: '--font-manrope',
   display: 'swap',
 });
+
+export const viewport: Viewport = {
+  themeColor: '#020D26',
+  width: 'device-width',
+  initialScale: 1,
+};
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.url),
@@ -60,6 +66,11 @@ export const metadata: Metadata = {
     description: 'Engineering excellence, tenancy reinstatement, and certified workforce for Singapore construction projects.',
     images: [`${SITE_CONFIG.url}/assets/hero-1.jpg`],
   },
+  manifest: '/site.webmanifest',
+  icons: {
+    icon: '/favicon.ico',
+    apple: '/assets/bsm-logo.jpeg',
+  },
   robots: {
     index: true,
     follow: true,
@@ -71,6 +82,9 @@ export const metadata: Metadata = {
       'max-snippet': -1,
     },
   },
+  verification: {
+    google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || '',
+  },
 };
 
 export default function RootLayout({
@@ -79,7 +93,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`${inter.variable} ${manrope.variable}`}>
+    <html lang="en-SG" className={`${inter.variable} ${manrope.variable}`}>
       <head>
         <meta name="geo.region" content="SG" />
         <meta name="geo.placename" content="Singapore" />
@@ -89,6 +103,12 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify(getOrganizationSchema()),
+          }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(getWebSiteSchema()),
           }}
         />
       </head>

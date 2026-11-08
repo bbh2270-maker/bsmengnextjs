@@ -7,10 +7,15 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: '*',
         allow: '/',
-        disallow: ['/api/', '/admin/', '/wp-admin/', '/_next/'],
+        disallow: ['/api/', '/admin/', '/wp-admin/'],
       },
       {
         userAgent: 'Googlebot',
+        allow: '/',
+        disallow: ['/api/', '/admin/', '/wp-admin/'],
+      },
+      {
+        userAgent: 'Bingbot',
         allow: '/',
         disallow: ['/api/', '/admin/', '/wp-admin/'],
       },
