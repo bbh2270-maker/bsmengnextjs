@@ -155,10 +155,10 @@ export default async function DynamicPage({
                 </p>
                 <div className="mt-6">
                   <a
-                    href="tel:+6569800553"
+                    href="tel:+6593590914"
                     className="inline-flex w-full items-center justify-center rounded-lg bg-brand py-3 text-sm font-bold text-on-dark transition hover:bg-brand-accent"
                   >
-                    Call (+65) 6980 0553
+                    Call (+65) 9359 0914
                   </a>
                 </div>
               </div>

@@ -10,7 +10,7 @@ import original from "@/components/site/site-original.json";
 
 export const metadata: Metadata = generatePageMetadata({
   title: "Contact BSM Engineering & Construction Singapore",
-  description: "Contact BSM Engineering for office reinstatement, manpower supply, electrical, ceiling, and construction works in Singapore. Visit Pioneer Point office or call (+65) 6980 0553.",
+  description: "Contact BSM Engineering for office reinstatement, manpower supply, electrical, ceiling, and construction works in Singapore. Visit Pioneer Point office or call (+65) 9359 0914.",
   path: "/contact-us",
   image: "/assets/hero-1.jpg",
   keywords: [

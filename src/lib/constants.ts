@@ -4,7 +4,7 @@ export const SITE_CONFIG = {
   description: 'BSM Engineering & Construction Pte Ltd is a leading Singapore provider of skilled construction manpower, office reinstatement, hacking, electrical, false ceiling, plumbing, and turnkey engineering services.',
   url: 'https://www.bsmengg.com',
   email: 'enquiry@bsmengg.com',
-  phone: '(+65) 6980 0553',
+  phone: '(+65) 9359 0914',
   address: '5 Soon Lee St, #04-49 Pioneer Point, Singapore 627607',
   founded: 2008,
   social: {
@@ -324,6 +324,6 @@ export const FAQ_ITEMS = [
   },
   {
     question: 'How can I request a free site inspection and itemized quotation?',
-    answer: 'You can contact us via our website quote form, email enquiry@bsmengg.com, or call (+65) 6980 0553. Our site estimators provide a free on-site survey and a transparent, itemized quotation within 24 hours with zero hidden costs.',
+    answer: 'You can contact us via our website quote form, email enquiry@bsmengg.com, or call (+65) 9359 0914. Our site estimators provide a free on-site survey and a transparent, itemized quotation within 24 hours with zero hidden costs.',
   },
 ] as const;

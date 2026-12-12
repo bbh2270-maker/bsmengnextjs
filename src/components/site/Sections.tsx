@@ -178,7 +178,7 @@ export function Footer() {
       <div className="mx-auto grid max-w-7xl gap-12 px-6 py-20 md:grid-cols-2 lg:grid-cols-[1.4fr_1.1fr_0.8fr_1.2fr] lg:px-10">
         <div className="text-center lg:text-left">
           <img src="/assets/bsm-logo.jpeg" alt="BSM Engineering" className="mx-auto h-28 w-auto lg:mx-0 rounded-md" loading="lazy" />
-          <a href="tel:+6569800553" className="mt-6 block font-display text-3xl font-extrabold hover:text-brand-light">(+65) 6980 0553</a>
+          <a href="tel:+6593590914" className="mt-6 block font-display text-3xl font-extrabold hover:text-brand-light">(+65) 9359 0914</a>
           <p className="mt-6 text-sm leading-7 text-on-dark-muted">BSM Engineering is a construction company specialized in providing dedicated reinstatement and repair works services. With the team’s expertise, we are able to work on-site during normal business hours as well as after-hours for those who need their premises restored quickly.</p>
         </div>
         <div>
@@ -193,7 +193,7 @@ export function Footer() {
           <FootTitle>Contact Info</FootTitle>
           <ul className="space-y-7">
             <FootContact icon={Mail} t="Email" href="mailto:enquiry@bsmengg.com" lines={["enquiry@bsmengg.com"]} />
-            <FootContact icon={Phone} t="Contact Us" href="tel:+6569800553" lines={["+65 6980 0553"]} />
+            <FootContact icon={Phone} t="Contact Us" href="tel:+6593590914" lines={["+65 9359 0914"]} />
             <FootContact icon={MapPin} t="Address" lines={["5 Soon Lee St, #04-49", "Pioneer Point, Singapore 627607"]} />
           </ul>
         </div>
